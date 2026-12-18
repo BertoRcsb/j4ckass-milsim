@@ -52,7 +52,7 @@
 ## Credenciais Padrão
 
 **Email:** `admin@j4ckass.local`  
-**Senha:** `Admin@12345`
+**Senha:** `[defina por variável de ambiente]`
 
 ⚠️ **Importante:** Altere as credenciais padrão em produção usando variáveis de ambiente:
 ```bash
@@ -134,7 +134,7 @@ Páginas protegidas verificam `[Authorize]` antes de executar.
 # Email do admin padrão (default: admin@j4ckass.local)
 ADMIN_EMAIL=seu-email@dominio.com
 
-# Senha do admin padrão (default: Admin@12345)
+# Senha do admin padrão (default: [defina por variável de ambiente]
 ADMIN_PASSWORD=sua-senha-forte
 
 # Banco de dados (default: app.db)
