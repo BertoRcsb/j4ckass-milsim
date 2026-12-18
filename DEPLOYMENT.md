@@ -53,7 +53,7 @@ Criar arquivo `.env` ou configurar no servidor:
 ```bash
 # Admin padrão (obrigatório alterar em produção)
 ADMIN_EMAIL=admin@j4ckass.local
-ADMIN_PASSWORD=Admin@12345
+ADMIN_PASSWORD=[defina por variável de ambiente]
 
 # Banco de dados (opcional)
 # Padrão: app.db (SQLite)
