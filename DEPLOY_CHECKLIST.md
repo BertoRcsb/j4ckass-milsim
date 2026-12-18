@@ -80,7 +80,7 @@ Build:
 docker build -t j4ckass-milsim:1.0 .
 docker run -e ASPNETCORE_ENVIRONMENT=Production \
            -e ADMIN_EMAIL=admin@j4ckass.local \
-           -e ADMIN_PASSWORD=Admin@12345 \
+           -e ADMIN_PASSWORD=[defina por variável de ambiente] \
            -p 443:443 -p 80:80 \
            j4ckass-milsim:1.0
 ```
