@@ -62,7 +62,7 @@ https://j4ckass-milsim.azurewebsites.net
 
 ### Login Admin:
 - **Email:** admin@j4ckass.local
-- **Senha:** Admin@12345
+- **Senha:** [defina por variável de ambiente]
 
 ### Ver Logs:
 ```bash
