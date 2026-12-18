@@ -167,7 +167,7 @@ dotnet build
 dotnet run
 
 # Acesse: https://localhost:5001
-# Admin: admin@j4ckass.local / Admin@12345
+# Admin: admin@j4ckass.local / [defina por variável de ambiente]
 ```
 
 ---
