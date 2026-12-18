@@ -238,7 +238,7 @@ Implementações de segurança:
 
 ```
 Email:    admin@j4ckass.local
-Senha:    Admin@12345
+Senha:    [defina por variável de ambiente]
 ```
 
 ⚠️ **MUDE EM PRODUÇÃO!**
